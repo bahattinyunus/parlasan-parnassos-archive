@@ -96,10 +96,12 @@ Bu reponun derlenmesinde temel alınan literatür ve araştırma alıntıları a
 4. **Epigrafi ve Yazıt Bilimi:** Parnassos kilise zemininde bulunan Grekçe yazıtın I. Leon dönemine (MS 469-470) tarihlenmesi ve ilgili filolojik çeviriler.
 5. **Kültür Varlıkları ve Müzeler Genel Müdürlüğü:** Kale Höyük Arkeolojik Sit Alanı tescil fişleri ve envanter kayıtları (1993, 1. ve 3. Derece Sit Kararları).ਊ瀼愠楬湧∽散瑮牥㸢 㰠畳㹢敄楳湧戠⁹猼牴湯㹧牁瑡䐠湹浡捩㱳猯牴湯㹧⼼畳㹢㰊瀯ਾ
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
